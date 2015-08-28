@@ -15,19 +15,19 @@
 * SymbolName
 
 ## Tests
-TestDecimalRoundingDown
-TestDecimalRoundingHundredsDown
+* TestDecimalRoundingDown
+* TestDecimalRoundingHundredsDown
 
-TestDecimalRoundingUp
-TestDecimalRoundingHundredsUp
+* TestDecimalRoundingUp
+* TestDecimalRoundingHundredsUp
 
-TestDecimalRoundingToInt
+* TestDecimalRoundingToInt
 
-TestIntegerRoundingDown
-TestIntegerRoundingHundredsDown
+* TestIntegerRoundingDown
+* TestIntegerRoundingHundredsDown
 
-TestIntegerRoundingUp
-TestIntegerRoundingHundredsUp
+* TestIntegerRoundingUp
+* TestIntegerRoundingHundredsUp
 
-TestMonthPeriod
-TestSpanOfYears
+* TestMonthPeriod
+* TestSpanOfYears
